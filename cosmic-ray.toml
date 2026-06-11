@@ -2,7 +2,11 @@
 module-path = "gilded_rose.py"
 timeout = 30.0
 excluded-modules = []
-test-command = ".venv/bin/python -m pytest -q test_gilded_rose_approval.py"
+# `env CI=1` makes the approval reporter quiet: mutants fail by the hundreds here, and we
+# must not pop a diff tool for each. (cosmic-ray shlex-splits this into argv with no shell,
+# so the `env` wrapper is how we set the variable; a bare `CI=1 ...` prefix would be
+# misread as the program name.) CI only changes how a failure is reported, not pass/fail.
+test-command = "env CI=1 .venv/bin/python -m pytest -q test_gilded_rose_approval.py"
 
 [cosmic-ray.distributor]
 name = "local"
