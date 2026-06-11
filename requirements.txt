@@ -1,5 +1,5 @@
-pytest
-approvaltests
-pytest-approvaltests
-coverage
-cosmic-ray
+pytest==9.0.3
+approvaltests==18.0.5
+pytest-approvaltests==0.2.4
+coverage==7.14.1
+cosmic-ray==8.4.6
