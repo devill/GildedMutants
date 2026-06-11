@@ -12,3 +12,4 @@ session.sqlite
 *.received.txt
 htmlcov/
 mutation-report.html
+.claude-channel/
