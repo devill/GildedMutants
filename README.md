@@ -78,6 +78,6 @@ What each command does:
 
 ### Step 4 — Close the gaps
 
-> **Ask the AI agent to add tests that kill the remaining mutants.**
+> **Ask the AI agent to look at the mutation testing report, find the meaningful mutants, and add tests that kill them. A mutant is meaningful if the change can actually change the systems observed behavior in a testable way.**
 
 Then re-run Step 3 and watch the survival rate drop.
