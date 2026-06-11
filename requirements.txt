@@ -1,0 +1,5 @@
+pytest
+approvaltests
+pytest-approvaltests
+coverage
+cosmic-ray

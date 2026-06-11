@@ -1,0 +1,14 @@
+*.pyc
+.cache
+.coverage
+.idea/
+*.iml
+.venv/
+venv/
+.pytest_cache/
+__pycache__/
+.approval_tests_temp/
+session.sqlite
+*.received.txt
+htmlcov/
+mutation-report.html

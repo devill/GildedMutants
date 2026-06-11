@@ -1,0 +1,7 @@
+-------- day 0 --------
+name, sellIn, quality
+Backstage passes to a TAFKAL80ETC concert, 15, 20
+
+-------- day 1 --------
+name, sellIn, quality
+Backstage passes to a TAFKAL80ETC concert, 14, 21

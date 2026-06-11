@@ -1,0 +1,7 @@
+-------- day 0 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 0, 80
+
+-------- day 1 --------
+name, sellIn, quality
+Sulfuras, Hand of Ragnaros, 0, 80

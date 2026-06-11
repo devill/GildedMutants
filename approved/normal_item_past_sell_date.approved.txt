@@ -1,0 +1,11 @@
+-------- day 0 --------
+name, sellIn, quality
++5 Dexterity Vest, 0, 10
+
+-------- day 1 --------
+name, sellIn, quality
++5 Dexterity Vest, -1, 8
+
+-------- day 2 --------
+name, sellIn, quality
++5 Dexterity Vest, -2, 6
