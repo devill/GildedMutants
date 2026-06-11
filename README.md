@@ -74,13 +74,3 @@ open mutation-report.html
 > **Ask the AI agent to add tests that kill the remaining mutants.**
 
 Then re-run Step 3 and watch the survival rate drop.
-
----
-
-## Other commands
-
-Run the kata's day-by-day fixture for N days (handy for eyeballing behaviour):
-
-```bash
-.venv/bin/python texttest_fixture.py 10
-```
