@@ -60,12 +60,19 @@ A mutation tester does Step 2 automatically: it makes hundreds of small code cha
 IMPORTANT: Revert your changes first!
 
 ```bash
-.venv/bin/cosmic-ray init cosmic-ray.toml session.sqlite   # enumerate the mutants
-.venv/bin/cosmic-ray exec cosmic-ray.toml session.sqlite   # run the suite against each (~30s)
-.venv/bin/cr-rate session.sqlite                           # headline survival rate
-.venv/bin/cr-html  session.sqlite > mutation-report.html   # browsable report
+.venv/bin/cosmic-ray init cosmic-ray.toml session.sqlite
+.venv/bin/cosmic-ray exec cosmic-ray.toml session.sqlite
+.venv/bin/cr-rate session.sqlite
+.venv/bin/cr-html session.sqlite > mutation-report.html
 open mutation-report.html
 ```
+
+What each command does:
+
+- `cosmic-ray init` — enumerate the mutants into the session database
+- `cosmic-ray exec` — run the suite against each mutant (~30s)
+- `cr-rate` — print the headline survival rate
+- `cr-html` — write a browsable report (then `open` it)
 
 > **Run the mutation testing tool and look at the HTML report. What did you observe?**
 
